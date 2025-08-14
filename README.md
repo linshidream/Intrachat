@@ -78,7 +78,7 @@ java -jar target/intrachat-0.0.1-SNAPSHOT.jar
 
 
 ### 📄 License
-This project is licensed under the Apache License 2.0 - see the [LICENSE](./LICENSE) file for details.
+本项目遵循  **Apache License 2.0** 开源协议 [LICENSE](./LICENSE) 发布
 
 
 ### 🧙‍♂️ 开发者
@@ -88,3 +88,11 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](./LICE
 GitHub / 小红书 / 微信公众号：**@林是梦**
 
 **未来开放技术交流群...**
+
+
+
+### 📜 免责声明
+
+- 使用本项目产生的任何直接或间接后果，均由使用者自行承担，与本项目作者及贡献者无关。
+- 在部署、使用本项目之前，请确保您所在地区允许此类软件的运行和使用，并已完成相应的备案与合规要求。
+- 若您不同意上述任何条款，请立即停止使用并删除本项目的全部代码与数据。
